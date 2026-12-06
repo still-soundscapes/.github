@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260" role="img" aria-label="Five Still soundscapes: Veil, Cabin, Ember, Canopy, and Undertow">
+  <defs>
+    <linearGradient id="sc_light_veil_bg" x1="15%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#d4dbed"/><stop offset="100%" stop-color="#b0bdd9"/></linearGradient>
+<radialGradient id="sc_light_veil_aura" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#f5f7ff" stop-opacity="0.300"/><stop offset="55%" stop-color="#8091c4" stop-opacity="0.10"/><stop offset="100%" stop-color="#8091c4" stop-opacity="0"/></radialGradient><clipPath id="sc_light_veil_card"><rect x="0.5" y="0.5" width="243" height="259" rx="18"/></clipPath><clipPath id="sc_light_veil_art"><rect x="0" y="0" width="244" height="192"/></clipPath><linearGradient id="sc_light_cabin_bg" x1="15%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#d1d9de"/><stop offset="100%" stop-color="#e3cfba"/></linearGradient>
+<linearGradient id="sc_light_cabin_shelter" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#e3cfba"/><stop offset="100%" stop-color="#9e7859" stop-opacity="0.92"/></linearGradient>
+<radialGradient id="sc_light_cabin_lamp" cx="50%" cy="94%" r="58%"><stop offset="0%" stop-color="#fcedd6" stop-opacity="0.340"/><stop offset="100%" stop-color="#fcedd6" stop-opacity="0"/></radialGradient><clipPath id="sc_light_cabin_card"><rect x="0.5" y="0.5" width="243" height="259" rx="18"/></clipPath><clipPath id="sc_light_cabin_art"><rect x="0" y="0" width="244" height="192"/></clipPath><linearGradient id="sc_light_ember_bg" x1="15%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#f0d9c7"/><stop offset="100%" stop-color="#d9a382"/></linearGradient>
+<radialGradient id="sc_light_ember_p0" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffe0ad" stop-opacity="0.286"/><stop offset="48%" stop-color="#c77857" stop-opacity="0.440"/><stop offset="100%" stop-color="#c77857" stop-opacity="0"/></radialGradient>
+<radialGradient id="sc_light_ember_p1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffe0ad" stop-opacity="0.260"/><stop offset="48%" stop-color="#b56142" stop-opacity="0.400"/><stop offset="100%" stop-color="#b56142" stop-opacity="0"/></radialGradient>
+<radialGradient id="sc_light_ember_p2" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffe0ad" stop-opacity="0.247"/><stop offset="48%" stop-color="#f2c79c" stop-opacity="0.380"/><stop offset="100%" stop-color="#f2c79c" stop-opacity="0"/></radialGradient>
+<linearGradient id="sc_light_ember_bed" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#b56142" stop-opacity="0.530"/><stop offset="100%" stop-color="#a84c2e" stop-opacity="0.65"/></linearGradient><clipPath id="sc_light_ember_card"><rect x="0.5" y="0.5" width="243" height="259" rx="18"/></clipPath><clipPath id="sc_light_ember_art"><rect x="0" y="0" width="244" height="192"/></clipPath><linearGradient id="sc_light_canopy_bg" x1="15%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#d6e6d9"/><stop offset="100%" stop-color="#abc9b2"/></linearGradient>
+<radialGradient id="sc_light_canopy_clr" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ebfaeb" stop-opacity="0.220"/><stop offset="100%" stop-color="#ebfaeb" stop-opacity="0"/></radialGradient>
+<linearGradient id="sc_light_canopy_wind" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f0f7ed" stop-opacity="0"/><stop offset="25%" stop-color="#f0f7ed" stop-opacity="0.370"/><stop offset="75%" stop-color="#f0f7ed" stop-opacity="0.370"/><stop offset="100%" stop-color="#f0f7ed" stop-opacity="0"/></linearGradient><clipPath id="sc_light_canopy_card"><rect x="0.5" y="0.5" width="243" height="259" rx="18"/></clipPath><clipPath id="sc_light_canopy_art"><rect x="0" y="0" width="244" height="192"/></clipPath><linearGradient id="sc_light_undertow_bg" x1="15%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#d1e3eb"/><stop offset="100%" stop-color="#9ec4d4"/></linearGradient><clipPath id="sc_light_undertow_card"><rect x="0.5" y="0.5" width="243" height="259" rx="18"/></clipPath><clipPath id="sc_light_undertow_art"><rect x="0" y="0" width="244" height="192"/></clipPath>
+  </defs>
+  <g transform="translate(0, 0)">
+    <g clip-path="url(#sc_light_veil_card)">
+      <rect x="0" y="0" width="244" height="260" fill="#fcfbf7"/>
+      <g clip-path="url(#sc_light_veil_art)">
+        <rect x="0" y="0" width="244" height="192" fill="url(#sc_light_veil_bg)"/>
+<ellipse cx="122.0" cy="99.8" rx="131.8" ry="102.8" fill="url(#sc_light_veil_aura)"/>
+<path d="M228.92,90.12 L228.94,92.90 L228.50,95.70 L227.61,98.52 L226.27,101.34 L224.47,104.16 L222.24,106.96 L219.58,109.73 L216.51,112.46 L213.02,115.13 L209.15,117.74 L204.91,120.27 L200.31,122.72 L195.37,125.06 L190.12,127.30 L184.58,129.42 L178.77,131.41 L172.72,133.27 L166.45,134.99 L159.99,136.55 L153.37,137.96 L146.61,139.20 L139.75,140.28 L132.81,141.18 L125.82,141.91 L118.82,142.45 L111.83,142.81 L104.89,142.99 L98.02,142.99 L91.25,142.80 L84.62,142.42 L78.14,141.87 L71.85,141.13 L65.78,140.22 L59.94,139.13 L54.38,137.87 L49.10,136.46 L44.13,134.88 L39.50,133.16 L35.22,131.29 L31.32,129.29 L27.80,127.16 L24.68,124.91 L21.98,122.56 L19.71,120.11 L17.88,117.58 L16.49,114.96 L15.56,112.29 L15.08,109.56 L15.06,106.78 L15.50,103.98 L16.39,101.16 L17.73,98.34 L19.53,95.52 L21.76,92.72 L24.42,89.95 L27.49,87.22 L30.98,84.55 L34.85,81.94 L39.09,79.41 L43.69,76.96 L48.63,74.62 L53.88,72.38 L59.42,70.26 L65.23,68.27 L71.28,66.41 L77.55,64.69 L84.01,63.13 L90.63,61.72 L97.39,60.48 L104.25,59.40 L111.19,58.50 L118.18,57.77 L125.18,57.23 L132.17,56.87 L139.11,56.69 L145.98,56.69 L152.75,56.88 L159.38,57.26 L165.86,57.81 L172.15,58.55 L178.22,59.46 L184.06,60.55 L189.62,61.81 L194.90,63.22 L199.87,64.80 L204.50,66.52 L208.78,68.39 L212.68,70.39 L216.20,72.52 L219.32,74.77 L222.02,77.12 L224.29,79.57 L226.12,82.10 L227.51,84.72 L228.44,87.39 L228.92,90.12 Z" fill="none" stroke="#6375ad" stroke-opacity="0.460" stroke-width="1.9"/>
+<circle cx="218.94" cy="110.33" r="7.04" fill="#ffffff" fill-opacity="0.18"/>
+<circle cx="218.94" cy="110.33" r="3.20" fill="#ffffff" fill-opacity="0.670"/>
+<path d="M202.77,134.37 L200.82,138.45 L198.53,142.37 L195.92,146.11 L192.98,149.64 L189.75,152.97 L186.22,156.06 L182.42,158.92 L178.36,161.52 L174.06,163.86 L169.54,165.92 L164.81,167.71 L159.90,169.20 L154.83,170.39 L149.61,171.28 L144.28,171.87 L138.85,172.15 L133.35,172.11 L127.81,171.77 L122.23,171.12 L116.66,170.17 L111.11,168.91 L105.60,167.36 L100.17,165.52 L94.83,163.40 L89.60,161.00 L84.52,158.34 L79.59,155.44 L74.85,152.29 L70.31,148.92 L65.99,145.34 L61.91,141.57 L58.08,137.62 L54.54,133.50 L51.27,129.24 L48.32,124.86 L45.68,120.36 L43.36,115.78 L41.38,111.14 L39.75,106.44 L38.47,101.71 L37.54,96.98 L36.98,92.26 L36.78,87.57 L36.95,82.94 L37.48,78.37 L38.38,73.90 L39.63,69.54 L41.23,65.31 L43.18,61.23 L45.47,57.31 L48.08,53.57 L51.02,50.04 L54.25,46.71 L57.78,43.62 L61.58,40.76 L65.64,38.16 L69.94,35.82 L74.46,33.76 L79.19,31.97 L84.10,30.48 L89.17,29.29 L94.39,28.40 L99.72,27.81 L105.15,27.53 L110.65,27.57 L116.19,27.91 L121.77,28.56 L127.34,29.51 L132.89,30.77 L138.40,32.32 L143.83,34.16 L149.17,36.28 L154.40,38.68 L159.48,41.34 L164.41,44.24 L169.15,47.39 L173.69,50.76 L178.01,54.34 L182.09,58.11 L185.92,62.06 L189.46,66.18 L192.73,70.44 L195.68,74.82 L198.32,79.32 L200.64,83.90 L202.62,88.54 L204.25,93.24 L205.53,97.97 L206.46,102.70 L207.02,107.42 L207.22,112.11 L207.05,116.74 L206.52,121.31 L205.62,125.78 L204.37,130.14 L202.77,134.37 Z" fill="none" stroke="#8091c4" stroke-opacity="0.520" stroke-width="1.5"/>
+<circle cx="81.19" cy="156.42" r="7.04" fill="#ffffff" fill-opacity="0.18"/>
+<circle cx="81.19" cy="156.42" r="3.20" fill="#ffffff" fill-opacity="0.670"/>
+<path d="M175.92,77.00 L177.96,82.13 L179.76,87.34 L181.31,92.61 L182.61,97.91 L183.65,103.21 L184.43,108.50 L184.94,113.76 L185.17,118.95 L185.14,124.06 L184.84,129.07 L184.27,133.95 L183.43,138.69 L182.33,143.26 L180.97,147.65 L179.36,151.83 L177.50,155.78 L175.41,159.50 L173.08,162.96 L170.54,166.16 L167.79,169.06 L164.84,171.68 L161.71,173.98 L158.41,175.97 L154.96,177.63 L151.36,178.95 L147.64,179.94 L143.80,180.59 L139.88,180.89 L135.87,180.84 L131.81,180.45 L127.71,179.71 L123.58,178.63 L119.45,177.21 L115.32,175.46 L111.23,173.39 L107.18,171.00 L103.19,168.30 L99.28,165.32 L95.48,162.05 L91.78,158.52 L88.22,154.73 L84.80,150.71 L81.53,146.48 L78.45,142.04 L75.55,137.42 L72.84,132.64 L70.35,127.72 L68.08,122.68 L66.04,117.55 L64.24,112.34 L62.69,107.07 L61.39,101.77 L60.35,96.47 L59.57,91.18 L59.06,85.92 L58.83,80.73 L58.86,75.62 L59.16,70.61 L59.73,65.73 L60.57,60.99 L61.67,56.42 L63.03,52.03 L64.64,47.85 L66.50,43.90 L68.59,40.18 L70.92,36.72 L73.46,33.52 L76.21,30.62 L79.16,28.00 L82.29,25.70 L85.59,23.71 L89.04,22.05 L92.64,20.73 L96.36,19.74 L100.20,19.09 L104.12,18.79 L108.13,18.84 L112.19,19.23 L116.29,19.97 L120.42,21.05 L124.55,22.47 L128.68,24.22 L132.77,26.29 L136.82,28.68 L140.81,31.38 L144.72,34.36 L148.52,37.63 L152.22,41.16 L155.78,44.95 L159.20,48.97 L162.47,53.20 L165.55,57.64 L168.45,62.26 L171.16,67.04 L173.65,71.96 L175.92,77.00 Z" fill="none" stroke="#f5f7ff" stroke-opacity="0.490" stroke-width="1.35"/>
+<circle cx="76.62" cy="30.23" r="9.24" fill="#ffffff" fill-opacity="0.18"/>
+<circle cx="76.62" cy="30.23" r="4.20" fill="#ffffff" fill-opacity="0.670"/>
+        <text x="122.0" y="90" text-anchor="middle" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="28" font-weight="400" letter-spacing="-0.5" fill="#212945">Veil</text>
+        <text x="122.0" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#3d4a70">Soft drifting noise</text>
+      </g>
+      <line x1="0" y1="192" x2="244" y2="192" stroke="#e4dfd5" stroke-width="1"/>
+      <rect x="63.0" y="211.0" width="118" height="30" rx="15" fill="#f0ebe1"/>
+      <circle cx="78.0" cy="226.0" r="4" fill="#4f6199"/>
+      <text x="89.0" y="230.2" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5e635b">Shade · Drift</text>
+    </g>
+    <rect x="0.5" y="0.5" width="243" height="259" rx="18" fill="none" stroke="#dcd7cd" stroke-width="1"/>
+  </g>
+  <g transform="translate(259, 0)">
+    <g clip-path="url(#sc_light_cabin_card)">
+      <rect x="0" y="0" width="244" height="260" fill="#fcfbf7"/>
+      <g clip-path="url(#sc_light_cabin_art)">
+        <rect x="0" y="0" width="244" height="192" fill="url(#sc_light_cabin_bg)"/>
+<line x1="243.0" y1="121.7" x2="239.2" y2="137.7" stroke="#5c7387" stroke-opacity="0.168" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="176.0" y1="62.0" x2="170.7" y2="84.0" stroke="#5c7387" stroke-opacity="0.265" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="109.0" y1="2.3" x2="102.3" y2="30.3" stroke="#5c7387" stroke-opacity="0.287" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="42.0" y1="88.5" x2="33.9" y2="122.5" stroke="#5c7387" stroke-opacity="0.220" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="248.3" y1="28.8" x2="244.5" y2="44.8" stroke="#5c7387" stroke-opacity="0.158" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="181.3" y1="99.7" x2="176.1" y2="121.7" stroke="#5c7387" stroke-opacity="0.260" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="114.3" y1="40.0" x2="107.6" y2="68.0" stroke="#5c7387" stroke-opacity="0.288" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="47.4" y1="-19.7" x2="39.2" y2="14.3" stroke="#5c7387" stroke-opacity="0.228" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="253.7" y1="66.5" x2="249.8" y2="82.5" stroke="#5c7387" stroke-opacity="0.149" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="186.7" y1="6.8" x2="181.4" y2="28.8" stroke="#5c7387" stroke-opacity="0.254" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="119.7" y1="77.7" x2="113.0" y2="105.7" stroke="#5c7387" stroke-opacity="0.289" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="52.7" y1="18.0" x2="44.5" y2="52.0" stroke="#5c7387" stroke-opacity="0.235" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="259.0" y1="104.2" x2="255.1" y2="120.2" stroke="#5c7387" stroke-opacity="0.139" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="192.0" y1="44.5" x2="186.7" y2="66.5" stroke="#5c7387" stroke-opacity="0.247" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="125.0" y1="-15.2" x2="118.3" y2="12.8" stroke="#5c7387" stroke-opacity="0.290" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="58.0" y1="55.7" x2="49.9" y2="89.7" stroke="#5c7387" stroke-opacity="0.243" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="-9.0" y1="-4.0" x2="-12.8" y2="12.0" stroke="#5c7387" stroke-opacity="0.132" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="197.3" y1="82.2" x2="192.1" y2="104.2" stroke="#5c7387" stroke-opacity="0.240" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="130.3" y1="22.5" x2="123.6" y2="50.5" stroke="#5c7387" stroke-opacity="0.290" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="63.4" y1="108.7" x2="55.2" y2="142.7" stroke="#5c7387" stroke-opacity="0.249" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="-3.6" y1="33.7" x2="-7.5" y2="49.7" stroke="#5c7387" stroke-opacity="0.142" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="202.7" y1="119.9" x2="197.4" y2="141.9" stroke="#5c7387" stroke-opacity="0.233" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="135.7" y1="60.2" x2="129.0" y2="88.2" stroke="#5c7387" stroke-opacity="0.289" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="68.7" y1="0.5" x2="60.5" y2="34.5" stroke="#5c7387" stroke-opacity="0.256" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="1.7" y1="86.7" x2="-2.1" y2="102.7" stroke="#5c7387" stroke-opacity="0.151" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="208.0" y1="11.7" x2="202.7" y2="33.7" stroke="#5c7387" stroke-opacity="0.226" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="141.0" y1="97.9" x2="134.3" y2="125.9" stroke="#5c7387" stroke-opacity="0.288" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M -4,192.0 L -4,123.0 L 4.9,119.0 L 122.0,42.2 L 239.1,119.0 L 248.0,123.0 L 248.0,192.0 Z" fill="url(#sc_light_cabin_shelter)"/>
+<path d="M -4,192.0 L -4,123.0 L 4.9,119.0 L 122.0,42.2 L 239.1,119.0 L 248.0,123.0 L 248.0,192.0 Z" fill="url(#sc_light_cabin_lamp)"/>
+<path d="M -6,125.0 L 122.0,42.2 L 250.0,125.0" fill="none" stroke="#c29975" stroke-opacity="0.82" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="122.0" y="90" text-anchor="middle" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="28" font-weight="400" letter-spacing="-0.5" fill="#2e2621">Cabin</text>
+        <text x="122.0" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#52453b">Rain on a quiet roof</text>
+      </g>
+      <line x1="0" y1="192" x2="244" y2="192" stroke="#e4dfd5" stroke-width="1"/>
+      <rect x="55.0" y="211.0" width="134" height="30" rx="15" fill="#f0ebe1"/>
+      <circle cx="70.0" cy="226.0" r="4" fill="#8a5c3b"/>
+      <text x="81.0" y="230.2" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5e635b">Weather · Room</text>
+    </g>
+    <rect x="0.5" y="0.5" width="243" height="259" rx="18" fill="none" stroke="#dcd7cd" stroke-width="1"/>
+  </g>
+  <g transform="translate(518, 0)">
+    <g clip-path="url(#sc_light_ember_card)">
+      <rect x="0" y="0" width="244" height="260" fill="#fcfbf7"/>
+      <g clip-path="url(#sc_light_ember_art)">
+        <rect x="0" y="0" width="244" height="192" fill="url(#sc_light_ember_bg)"/>
+<ellipse cx="65.5" cy="201.3" rx="95.2" ry="122.9" fill="url(#sc_light_ember_p0)"/>
+<ellipse cx="189.5" cy="192.5" rx="90.3" ry="122.9" fill="url(#sc_light_ember_p1)"/>
+<ellipse cx="114.7" cy="183.0" rx="119.6" ry="122.9" fill="url(#sc_light_ember_p2)"/>
+<path d="M 0,192.0 L 0,153.6 L 0.0,154.4 L 5.1,153.9 L 10.2,153.3 L 15.2,152.7 L 20.3,152.1 L 25.4,151.4 L 30.5,150.7 L 35.6,150.0 L 40.7,149.3 L 45.8,148.5 L 50.8,147.7 L 55.9,146.9 L 61.0,146.0 L 66.1,145.2 L 71.2,144.3 L 76.2,143.5 L 81.3,142.6 L 86.4,141.8 L 91.5,140.9 L 96.6,140.2 L 101.7,139.4 L 106.8,138.7 L 111.8,138.1 L 116.9,137.5 L 122.0,137.0 L 127.1,136.6 L 132.2,136.4 L 137.2,136.2 L 142.3,136.1 L 147.4,136.1 L 152.5,136.2 L 157.6,136.5 L 162.7,136.9 L 167.8,137.4 L 172.8,138.0 L 177.9,138.7 L 183.0,139.6 L 188.1,140.5 L 193.2,141.6 L 198.2,142.7 L 203.3,143.9 L 208.4,145.2 L 213.5,146.5 L 218.6,147.9 L 223.7,149.3 L 228.8,150.8 L 233.8,152.3 L 238.9,153.7 L 244.0,155.1 L 244.0,192.0 Z" fill="url(#sc_light_ember_bed)"/>
+<circle cx="187.8" cy="69.7" r="3.3" fill="#ffe0ad" fill-opacity="0.027"/>
+<circle cx="187.8" cy="69.7" r="1.5" fill="#ffe0ad" fill-opacity="0.121"/>
+<circle cx="145.9" cy="125.8" r="5.1" fill="#ffe0ad" fill-opacity="0.082"/>
+<circle cx="145.9" cy="125.8" r="2.3" fill="#ffe0ad" fill-opacity="0.373"/>
+<circle cx="45.0" cy="107.6" r="3.3" fill="#ffe0ad" fill-opacity="0.119"/>
+<circle cx="45.0" cy="107.6" r="1.5" fill="#ffe0ad" fill-opacity="0.538"/>
+<circle cx="194.0" cy="163.7" r="5.1" fill="#ffe0ad" fill-opacity="0.059"/>
+<circle cx="194.0" cy="163.7" r="2.3" fill="#ffe0ad" fill-opacity="0.267"/>
+<circle cx="93.3" cy="145.5" r="3.3" fill="#ffe0ad" fill-opacity="0.112"/>
+<circle cx="93.3" cy="145.5" r="1.5" fill="#ffe0ad" fill-opacity="0.507"/>
+<circle cx="51.1" cy="71.1" r="5.1" fill="#ffe0ad" fill-opacity="0.035"/>
+<circle cx="51.1" cy="71.1" r="2.3" fill="#ffe0ad" fill-opacity="0.159"/>
+<circle cx="199.0" cy="127.3" r="6.8" fill="#ffe0ad" fill-opacity="0.144"/>
+<circle cx="199.0" cy="127.3" r="3.1" fill="#ffe0ad" fill-opacity="0.652"/>
+<circle cx="96.3" cy="109.0" r="5.1" fill="#ffe0ad" fill-opacity="0.010"/>
+<circle cx="96.3" cy="109.0" r="2.3" fill="#ffe0ad" fill-opacity="0.047"/>
+<circle cx="57.8" cy="165.2" r="6.8" fill="#ffe0ad" fill-opacity="0.054"/>
+<circle cx="57.8" cy="165.2" r="3.1" fill="#ffe0ad" fill-opacity="0.245"/>
+<circle cx="202.5" cy="90.8" r="3.3" fill="#ffe0ad" fill-opacity="0.084"/>
+<circle cx="202.5" cy="90.8" r="1.5" fill="#ffe0ad" fill-opacity="0.383"/>
+<circle cx="148.9" cy="147.0" r="5.1" fill="#ffe0ad" fill-opacity="0.108"/>
+<circle cx="148.9" cy="147.0" r="2.3" fill="#ffe0ad" fill-opacity="0.491"/>
+        <text x="122.0" y="78" text-anchor="middle" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="28" font-weight="400" letter-spacing="-0.5" fill="#3d211a">Ember</text>
+        <text x="122.0" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#66382b">Warm hearth glow</text>
+      </g>
+      <line x1="0" y1="192" x2="244" y2="192" stroke="#e4dfd5" stroke-width="1"/>
+      <rect x="52.0" y="211.0" width="140" height="30" rx="15" fill="#f0ebe1"/>
+      <circle cx="67.0" cy="226.0" r="4" fill="#a84c2e"/>
+      <text x="78.0" y="230.2" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5e635b">Flicker · Warmth</text>
+    </g>
+    <rect x="0.5" y="0.5" width="243" height="259" rx="18" fill="none" stroke="#dcd7cd" stroke-width="1"/>
+  </g>
+  <g transform="translate(777, 0)">
+    <g clip-path="url(#sc_light_canopy_card)">
+      <rect x="0" y="0" width="244" height="260" fill="#fcfbf7"/>
+      <g clip-path="url(#sc_light_canopy_art)">
+        <rect x="0" y="0" width="244" height="192" fill="url(#sc_light_canopy_bg)"/>
+<ellipse cx="122.0" cy="65.3" rx="104.9" ry="78.7" fill="url(#sc_light_canopy_clr)"/>
+<path d="M9.8,26.5 L14.4,26.5 L19.1,26.4 L23.8,26.3 L28.5,26.2 L33.1,26.1 L37.8,25.9 L42.5,25.8 L47.2,25.6 L51.9,25.3 L56.5,25.1 L61.2,24.8 L65.9,24.5 L70.6,24.2 L75.2,23.8 L79.9,23.5 L84.6,23.1 L89.3,22.7 L93.9,22.3 L98.6,21.8 L103.3,21.4 L108.0,21.0 L112.6,20.5 L117.3,20.1 L122.0,19.7 L126.7,19.3 L131.4,18.9 L136.0,18.5 L140.7,18.2 L145.4,17.8 L150.1,17.6 L154.7,17.3 L159.4,17.1 L164.1,16.9 L168.8,16.8 L173.4,16.8 L178.1,16.8 L182.8,16.8 L187.5,16.9 L192.2,17.0 L196.8,17.3 L201.5,17.5 L206.2,17.8 L210.9,18.2 L215.5,18.7 L220.2,19.1 L224.9,19.7 L229.6,20.3 L234.2,20.9" fill="none" stroke="url(#sc_light_canopy_wind)" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M9.8,42.7 L14.4,42.5 L19.1,42.3 L23.8,42.1 L28.5,41.9 L33.1,41.5 L37.8,41.2 L42.5,40.8 L47.2,40.4 L51.9,39.9 L56.5,39.5 L61.2,39.0 L65.9,38.4 L70.6,37.9 L75.2,37.4 L79.9,36.8 L84.6,36.2 L89.3,35.7 L93.9,35.1 L98.6,34.6 L103.3,34.0 L108.0,33.5 L112.6,33.1 L117.3,32.6 L122.0,32.2 L126.7,31.8 L131.4,31.5 L136.0,31.2 L140.7,31.0 L145.4,30.8 L150.1,30.7 L154.7,30.6 L159.4,30.6 L164.1,30.6 L168.8,30.7 L173.4,30.9 L178.1,31.1 L182.8,31.4 L187.5,31.7 L192.2,32.1 L196.8,32.5 L201.5,33.0 L206.2,33.5 L210.9,34.1 L215.5,34.7 L220.2,35.3 L224.9,36.0 L229.6,36.7 L234.2,37.4" fill="none" stroke="url(#sc_light_canopy_wind)" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M9.8,126.9 L14.4,126.8 L19.1,126.9 L23.8,126.9 L28.5,126.9 L33.1,127.0 L37.8,127.1 L42.5,127.3 L47.2,127.4 L51.9,127.6 L56.5,127.9 L61.2,128.1 L65.9,128.4 L70.6,128.7 L75.2,129.0 L79.9,129.4 L84.6,129.8 L89.3,130.2 L93.9,130.6 L98.6,131.0 L103.3,131.4 L108.0,131.9 L112.6,132.3 L117.3,132.7 L122.0,133.2 L126.7,133.6 L131.4,134.0 L136.0,134.4 L140.7,134.7 L145.4,135.1 L150.1,135.4 L154.7,135.6 L159.4,135.9 L164.1,136.0 L168.8,136.2 L173.4,136.3 L178.1,136.3 L182.8,136.3 L187.5,136.2 L192.2,136.1 L196.8,135.9 L201.5,135.7 L206.2,135.4 L210.9,135.1 L215.5,134.7 L220.2,134.2 L224.9,133.7 L229.6,133.2 L234.2,132.6" fill="none" stroke="url(#sc_light_canopy_wind)" stroke-width="1.3" stroke-linecap="round"/>
+<ellipse cx="15.4" cy="149.8" rx="43.9" ry="46.1" fill="#78a385" fill-opacity="0.38"/>
+<ellipse cx="62.4" cy="161.3" rx="41.5" ry="40.3" fill="#78a385" fill-opacity="0.38"/>
+<ellipse cx="112.5" cy="172.8" rx="46.4" ry="34.6" fill="#78a385" fill-opacity="0.38"/>
+<ellipse cx="159.7" cy="165.1" rx="43.9" ry="38.4" fill="#78a385" fill-opacity="0.38"/>
+<ellipse cx="201.0" cy="153.6" rx="46.4" ry="44.2" fill="#78a385" fill-opacity="0.38"/>
+<ellipse cx="236.9" cy="142.1" rx="41.5" ry="48.0" fill="#78a385" fill-opacity="0.38"/>
+<ellipse cx="-1.4" cy="169.0" rx="48.8" ry="46.1" fill="#578566" fill-opacity="0.56"/>
+<ellipse cx="38.8" cy="176.6" rx="43.9" ry="38.4" fill="#578566" fill-opacity="0.56"/>
+<ellipse cx="86.8" cy="184.3" rx="43.9" ry="32.6" fill="#578566" fill-opacity="0.56"/>
+<ellipse cx="140.5" cy="182.4" rx="46.4" ry="34.6" fill="#578566" fill-opacity="0.56"/>
+<ellipse cx="195.9" cy="174.7" rx="46.4" ry="40.3" fill="#578566" fill-opacity="0.56"/>
+<ellipse cx="243.6" cy="165.1" rx="48.8" ry="48.0" fill="#578566" fill-opacity="0.56"/>
+<ellipse cx="13.0" cy="192.0" rx="51.2" ry="38.4" fill="#3b734f" fill-opacity="0.64"/>
+<ellipse cx="70.9" cy="197.8" rx="48.8" ry="32.6" fill="#3b734f" fill-opacity="0.64"/>
+<ellipse cx="129.3" cy="199.7" rx="53.7" ry="30.7" fill="#3b734f" fill-opacity="0.64"/>
+<ellipse cx="194.2" cy="195.8" rx="51.2" ry="36.5" fill="#3b734f" fill-opacity="0.64"/>
+<ellipse cx="242.2" cy="188.2" rx="46.4" ry="40.3" fill="#3b734f" fill-opacity="0.64"/>
+        <text x="122.0" y="78" text-anchor="middle" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="28" font-weight="400" letter-spacing="-0.5" fill="#1f3626">Canopy</text>
+        <text x="122.0" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#385942">Wind in the trees</text>
+      </g>
+      <line x1="0" y1="192" x2="244" y2="192" stroke="#e4dfd5" stroke-width="1"/>
+      <rect x="54.0" y="211.0" width="136" height="30" rx="15" fill="#f0ebe1"/>
+      <circle cx="69.0" cy="226.0" r="4" fill="#3b734f"/>
+      <text x="80.0" y="230.2" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5e635b">Breeze · Leaves</text>
+    </g>
+    <rect x="0.5" y="0.5" width="243" height="259" rx="18" fill="none" stroke="#dcd7cd" stroke-width="1"/>
+  </g>
+  <g transform="translate(1036, 0)">
+    <g clip-path="url(#sc_light_undertow_card)">
+      <rect x="0" y="0" width="244" height="260" fill="#fcfbf7"/>
+      <g clip-path="url(#sc_light_undertow_art)">
+        <rect x="0" y="0" width="244" height="192" fill="url(#sc_light_undertow_bg)"/>
+<path d="M 0,192.0 L 0.0,131.3 L 3.8,131.8 L 7.6,132.2 L 11.4,132.6 L 15.2,133.0 L 19.1,133.3 L 22.9,133.6 L 26.7,133.9 L 30.5,134.1 L 34.3,134.3 L 38.1,134.5 L 41.9,134.6 L 45.8,134.6 L 49.6,134.7 L 53.4,134.7 L 57.2,134.7 L 61.0,134.6 L 64.8,134.6 L 68.6,134.5 L 72.4,134.4 L 76.2,134.2 L 80.1,134.1 L 83.9,133.9 L 87.7,133.7 L 91.5,133.5 L 95.3,133.3 L 99.1,133.1 L 102.9,132.8 L 106.8,132.6 L 110.6,132.4 L 114.4,132.2 L 118.2,131.9 L 122.0,131.7 L 125.8,131.5 L 129.6,131.3 L 133.4,131.0 L 137.2,130.8 L 141.1,130.6 L 144.9,130.4 L 148.7,130.2 L 152.5,130.0 L 156.3,129.8 L 160.1,129.6 L 163.9,129.4 L 167.8,129.2 L 171.6,129.0 L 175.4,128.8 L 179.2,128.6 L 183.0,128.4 L 186.8,128.2 L 190.6,128.0 L 194.4,127.7 L 198.2,127.5 L 202.1,127.3 L 205.9,127.0 L 209.7,126.7 L 213.5,126.5 L 217.3,126.2 L 221.1,125.9 L 224.9,125.5 L 228.8,125.2 L 232.6,124.9 L 236.4,124.5 L 240.2,124.2 L 244.0,123.8 L 244.0,192.0 Z" fill="#6ba3b8" fill-opacity="0.360"/>
+<path d="M0.0,131.3 L3.8,131.8 L7.6,132.2 L11.4,132.6 L15.2,133.0 L19.1,133.3 L22.9,133.6 L26.7,133.9 L30.5,134.1 L34.3,134.3 L38.1,134.5 L41.9,134.6 L45.8,134.6 L49.6,134.7 L53.4,134.7 L57.2,134.7 L61.0,134.6 L64.8,134.6 L68.6,134.5 L72.4,134.4 L76.2,134.2 L80.1,134.1 L83.9,133.9 L87.7,133.7 L91.5,133.5 L95.3,133.3 L99.1,133.1 L102.9,132.8 L106.8,132.6 L110.6,132.4 L114.4,132.2 L118.2,131.9 L122.0,131.7 L125.8,131.5 L129.6,131.3 L133.4,131.0 L137.2,130.8 L141.1,130.6 L144.9,130.4 L148.7,130.2 L152.5,130.0 L156.3,129.8 L160.1,129.6 L163.9,129.4 L167.8,129.2 L171.6,129.0 L175.4,128.8 L179.2,128.6 L183.0,128.4 L186.8,128.2 L190.6,128.0 L194.4,127.7 L198.2,127.5 L202.1,127.3 L205.9,127.0 L209.7,126.7 L213.5,126.5 L217.3,126.2 L221.1,125.9 L224.9,125.5 L228.8,125.2 L232.6,124.9 L236.4,124.5 L240.2,124.2 L244.0,123.8" fill="none" stroke="#edf7fa" stroke-opacity="0.460" stroke-width="1.95" stroke-linecap="round"/>
+<path d="M 0,192.0 L 0.0,156.6 L 3.8,156.7 L 7.6,156.8 L 11.4,156.8 L 15.2,156.7 L 19.1,156.6 L 22.9,156.4 L 26.7,156.1 L 30.5,155.7 L 34.3,155.3 L 38.1,154.8 L 41.9,154.2 L 45.8,153.6 L 49.6,153.0 L 53.4,152.3 L 57.2,151.6 L 61.0,150.9 L 64.8,150.2 L 68.6,149.4 L 72.4,148.7 L 76.2,147.9 L 80.1,147.2 L 83.9,146.4 L 87.7,145.7 L 91.5,145.1 L 95.3,144.4 L 99.1,143.8 L 102.9,143.2 L 106.8,142.7 L 110.6,142.2 L 114.4,141.7 L 118.2,141.3 L 122.0,140.9 L 125.8,140.6 L 129.6,140.3 L 133.4,140.1 L 137.2,139.9 L 141.1,139.7 L 144.9,139.6 L 148.7,139.5 L 152.5,139.5 L 156.3,139.4 L 160.1,139.4 L 163.9,139.5 L 167.8,139.5 L 171.6,139.5 L 175.4,139.6 L 179.2,139.7 L 183.0,139.8 L 186.8,139.8 L 190.6,139.9 L 194.4,140.0 L 198.2,140.1 L 202.1,140.2 L 205.9,140.3 L 209.7,140.4 L 213.5,140.5 L 217.3,140.6 L 221.1,140.7 L 224.9,140.8 L 228.8,140.9 L 232.6,141.1 L 236.4,141.2 L 240.2,141.3 L 244.0,141.5 L 244.0,192.0 Z" fill="#478296" fill-opacity="0.500"/>
+<path d="M0.0,156.6 L3.8,156.7 L7.6,156.8 L11.4,156.8 L15.2,156.7 L19.1,156.6 L22.9,156.4 L26.7,156.1 L30.5,155.7 L34.3,155.3 L38.1,154.8 L41.9,154.2 L45.8,153.6 L49.6,153.0 L53.4,152.3 L57.2,151.6 L61.0,150.9 L64.8,150.2 L68.6,149.4 L72.4,148.7 L76.2,147.9 L80.1,147.2 L83.9,146.4 L87.7,145.7 L91.5,145.1 L95.3,144.4 L99.1,143.8 L102.9,143.2 L106.8,142.7 L110.6,142.2 L114.4,141.7 L118.2,141.3 L122.0,140.9 L125.8,140.6 L129.6,140.3 L133.4,140.1 L137.2,139.9 L141.1,139.7 L144.9,139.6 L148.7,139.5 L152.5,139.5 L156.3,139.4 L160.1,139.4 L163.9,139.5 L167.8,139.5 L171.6,139.5 L175.4,139.6 L179.2,139.7 L183.0,139.8 L186.8,139.8 L190.6,139.9 L194.4,140.0 L198.2,140.1 L202.1,140.2 L205.9,140.3 L209.7,140.4 L213.5,140.5 L217.3,140.6 L221.1,140.7 L224.9,140.8 L228.8,140.9 L232.6,141.1 L236.4,141.2 L240.2,141.3 L244.0,141.5" fill="none" stroke="#edf7fa" stroke-opacity="0.460" stroke-width="1.95" stroke-linecap="round"/>
+<path d="M 0,192.0 L 0.0,168.2 L 3.8,167.6 L 7.6,166.9 L 11.4,166.2 L 15.2,165.5 L 19.1,164.7 L 22.9,163.9 L 26.7,163.2 L 30.5,162.4 L 34.3,161.6 L 38.1,160.8 L 41.9,160.1 L 45.8,159.4 L 49.6,158.8 L 53.4,158.2 L 57.2,157.7 L 61.0,157.3 L 64.8,156.9 L 68.6,156.7 L 72.4,156.5 L 76.2,156.4 L 80.1,156.4 L 83.9,156.6 L 87.7,156.8 L 91.5,157.1 L 95.3,157.5 L 99.1,158.1 L 102.9,158.7 L 106.8,159.4 L 110.6,160.1 L 114.4,161.0 L 118.2,161.9 L 122.0,162.8 L 125.8,163.8 L 129.6,164.8 L 133.4,165.8 L 137.2,166.8 L 141.1,167.8 L 144.9,168.8 L 148.7,169.8 L 152.5,170.7 L 156.3,171.6 L 160.1,172.4 L 163.9,173.1 L 167.8,173.8 L 171.6,174.3 L 175.4,174.8 L 179.2,175.3 L 183.0,175.6 L 186.8,175.8 L 190.6,176.0 L 194.4,176.1 L 198.2,176.1 L 202.1,176.0 L 205.9,175.8 L 209.7,175.6 L 213.5,175.4 L 217.3,175.0 L 221.1,174.7 L 224.9,174.3 L 228.8,173.8 L 232.6,173.4 L 236.4,172.9 L 240.2,172.4 L 244.0,171.9 L 244.0,192.0 Z" fill="#2e7387" fill-opacity="0.620"/>
+<path d="M0.0,168.2 L3.8,167.6 L7.6,166.9 L11.4,166.2 L15.2,165.5 L19.1,164.7 L22.9,163.9 L26.7,163.2 L30.5,162.4 L34.3,161.6 L38.1,160.8 L41.9,160.1 L45.8,159.4 L49.6,158.8 L53.4,158.2 L57.2,157.7 L61.0,157.3 L64.8,156.9 L68.6,156.7 L72.4,156.5 L76.2,156.4 L80.1,156.4 L83.9,156.6 L87.7,156.8 L91.5,157.1 L95.3,157.5 L99.1,158.1 L102.9,158.7 L106.8,159.4 L110.6,160.1 L114.4,161.0 L118.2,161.9 L122.0,162.8 L125.8,163.8 L129.6,164.8 L133.4,165.8 L137.2,166.8 L141.1,167.8 L144.9,168.8 L148.7,169.8 L152.5,170.7 L156.3,171.6 L160.1,172.4 L163.9,173.1 L167.8,173.8 L171.6,174.3 L175.4,174.8 L179.2,175.3 L183.0,175.6 L186.8,175.8 L190.6,176.0 L194.4,176.1 L198.2,176.1 L202.1,176.0 L205.9,175.8 L209.7,175.6 L213.5,175.4 L217.3,175.0 L221.1,174.7 L224.9,174.3 L228.8,173.8 L232.6,173.4 L236.4,172.9 L240.2,172.4 L244.0,171.9" fill="none" stroke="#edf7fa" stroke-opacity="0.460" stroke-width="1.95" stroke-linecap="round"/>
+        <text x="122.0" y="78" text-anchor="middle" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="28" font-weight="400" letter-spacing="-0.5" fill="#1a3642">Undertow</text>
+        <text x="122.0" y="100" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#33596b">Ocean swells &amp; mist</text>
+      </g>
+      <line x1="0" y1="192" x2="244" y2="192" stroke="#e4dfd5" stroke-width="1"/>
+      <rect x="61.0" y="211.0" width="122" height="30" rx="15" fill="#f0ebe1"/>
+      <circle cx="76.0" cy="226.0" r="4" fill="#2e7387"/>
+      <text x="87.0" y="230.2" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5e635b">Swell · Spray</text>
+    </g>
+    <rect x="0.5" y="0.5" width="243" height="259" rx="18" fill="none" stroke="#dcd7cd" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Still Soundscapes — Some space for yourself.">
+  <defs>
+    <clipPath id="clip_light">
+      <rect x="0.5" y="0.5" width="1279" height="359" rx="22"/>
+    </clipPath>
+    <linearGradient id="bg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f2eb"/>
+      <stop offset="100%" stop-color="#eee9de"/>
+    </linearGradient>
+    <radialGradient id="orb_light_aura" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#4f6199" stop-opacity="0.18"/><stop offset="55%" stop-color="#8091c4" stop-opacity="0.07"/><stop offset="100%" stop-color="#8091c4" stop-opacity="0"/></radialGradient>
+<filter id="orb_light_blur" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="4.80"/></filter>
+  </defs>
+
+  <g clip-path="url(#clip_light)">
+    <rect x="0" y="0" width="1280" height="360" fill="url(#bg_light)"/>
+    <circle cx="972.0" cy="182.0" r="201.6" fill="url(#orb_light_aura)"/>
+<circle cx="972.0" cy="182.0" r="151.7" fill="none" stroke="#4f6199" stroke-opacity="0.14" stroke-width="0.96" stroke-dasharray="2.9 5.8"/>
+<path d="M1150.13,134.61 L1150.94,138.66 L1151.26,142.83 L1151.10,147.10 L1150.44,151.47 L1149.29,155.92 L1147.66,160.44 L1145.55,165.02 L1142.96,169.65 L1139.90,174.32 L1136.38,179.00 L1132.41,183.69 L1128.00,188.38 L1123.16,193.05 L1117.91,197.69 L1112.26,202.29 L1106.23,206.83 L1099.83,211.30 L1093.07,215.69 L1085.99,219.99 L1078.59,224.19 L1070.90,228.27 L1062.94,232.22 L1054.73,236.04 L1046.29,239.71 L1037.65,243.22 L1028.83,246.56 L1019.85,249.72 L1010.75,252.70 L1001.53,255.49 L992.24,258.07 L982.89,260.45 L973.51,262.61 L964.12,264.55 L954.76,266.26 L945.45,267.75 L936.20,268.99 L927.06,270.00 L918.04,270.77 L909.16,271.30 L900.46,271.57 L891.96,271.61 L883.67,271.40 L875.63,270.94 L867.85,270.24 L860.36,269.30 L853.17,268.12 L846.31,266.70 L839.79,265.05 L833.63,263.17 L827.86,261.07 L822.48,258.76 L817.51,256.23 L812.96,253.50 L808.85,250.57 L805.18,247.46 L801.98,244.17 L799.23,240.70 L796.97,237.08 L795.18,233.30 L793.87,229.39 L793.06,225.34 L792.74,221.17 L792.90,216.90 L793.56,212.53 L794.71,208.08 L796.34,203.56 L798.45,198.98 L801.04,194.35 L804.10,189.68 L807.62,185.00 L811.59,180.31 L816.00,175.62 L820.84,170.95 L826.09,166.31 L831.74,161.71 L837.77,157.17 L844.17,152.70 L850.93,148.31 L858.01,144.01 L865.41,139.81 L873.10,135.73 L881.06,131.78 L889.27,127.96 L897.71,124.29 L906.35,120.78 L915.17,117.44 L924.15,114.28 L933.25,111.30 L942.47,108.51 L951.76,105.93 L961.11,103.55 L970.49,101.39 L979.88,99.45 L989.24,97.74 L998.55,96.25 L1007.80,95.01 L1016.94,94.00 L1025.96,93.23 L1034.84,92.70 L1043.54,92.43 L1052.04,92.39 L1060.33,92.60 L1068.37,93.06 L1076.15,93.76 L1083.64,94.70 L1090.83,95.88 L1097.69,97.30 L1104.21,98.95 L1110.37,100.83 L1116.14,102.93 L1121.52,105.24 L1126.49,107.77 L1131.04,110.50 L1135.15,113.43 L1138.82,116.54 L1142.02,119.83 L1144.77,123.30 L1147.03,126.92 L1148.82,130.70 L1150.13,134.61 Z" fill="none" stroke="#6375ad" stroke-opacity="0.360" stroke-width="2.11"/>
+<path d="M1115.24,242.56 L1112.58,248.31 L1109.53,253.88 L1106.11,259.25 L1102.32,264.40 L1098.17,269.33 L1093.68,274.03 L1088.85,278.47 L1083.70,282.64 L1078.25,286.54 L1072.50,290.15 L1066.48,293.47 L1060.20,296.48 L1053.68,299.18 L1046.93,301.56 L1039.98,303.60 L1032.84,305.32 L1025.54,306.70 L1018.09,307.73 L1010.51,308.42 L1002.83,308.77 L995.06,308.76 L987.23,308.41 L979.36,307.72 L971.47,306.67 L963.58,305.29 L955.71,303.57 L947.88,301.51 L940.13,299.13 L932.46,296.43 L924.90,293.41 L917.46,290.09 L910.18,286.47 L903.07,282.57 L896.14,278.39 L889.43,273.94 L882.94,269.24 L876.69,264.31 L870.71,259.15 L865.00,253.77 L859.58,248.20 L854.48,242.45 L849.70,236.54 L845.25,230.47 L841.15,224.27 L837.40,217.96 L834.03,211.54 L831.04,205.05 L828.43,198.49 L826.21,191.89 L824.40,185.26 L822.98,178.62 L821.98,171.99 L821.39,165.39 L821.21,158.83 L821.45,152.34 L822.09,145.92 L823.15,139.61 L824.62,133.42 L826.49,127.35 L828.76,121.44 L831.42,115.69 L834.47,110.12 L837.89,104.75 L841.68,99.60 L845.83,94.67 L850.32,89.97 L855.15,85.53 L860.30,81.36 L865.75,77.46 L871.50,73.85 L877.52,70.53 L883.80,67.52 L890.32,64.82 L897.07,62.44 L904.02,60.40 L911.16,58.68 L918.46,57.30 L925.91,56.27 L933.49,55.58 L941.17,55.23 L948.94,55.24 L956.77,55.59 L964.64,56.28 L972.53,57.33 L980.42,58.71 L988.29,60.43 L996.12,62.49 L1003.87,64.87 L1011.54,67.57 L1019.10,70.59 L1026.54,73.91 L1033.82,77.53 L1040.93,81.43 L1047.86,85.61 L1054.57,90.06 L1061.06,94.76 L1067.31,99.69 L1073.29,104.85 L1079.00,110.23 L1084.42,115.80 L1089.52,121.55 L1094.30,127.46 L1098.75,133.53 L1102.85,139.73 L1106.60,146.04 L1109.97,152.46 L1112.96,158.95 L1115.57,165.51 L1117.79,172.11 L1119.60,178.74 L1121.02,185.38 L1122.02,192.01 L1122.61,198.61 L1122.79,205.17 L1122.55,211.66 L1121.91,218.08 L1120.85,224.39 L1119.38,230.58 L1117.51,236.65 L1115.24,242.56 Z" fill="none" stroke="#8091c4" stroke-opacity="0.440" stroke-width="1.92"/>
+<path d="M1063.54,122.02 L1067.88,128.91 L1071.95,135.95 L1075.75,143.11 L1079.26,150.38 L1082.48,157.74 L1085.40,165.16 L1088.01,172.63 L1090.29,180.12 L1092.26,187.62 L1093.89,195.10 L1095.19,202.55 L1096.16,209.94 L1096.78,217.26 L1097.06,224.47 L1097.00,231.58 L1096.59,238.54 L1095.84,245.35 L1094.76,251.99 L1093.34,258.43 L1091.58,264.67 L1089.50,270.68 L1087.09,276.45 L1084.37,281.95 L1081.35,287.19 L1078.02,292.13 L1074.40,296.77 L1070.50,301.10 L1066.33,305.10 L1061.90,308.77 L1057.23,312.09 L1052.32,315.05 L1047.19,317.64 L1041.86,319.87 L1036.33,321.71 L1030.63,323.18 L1024.77,324.25 L1018.76,324.94 L1012.63,325.23 L1006.38,325.14 L1000.04,324.65 L993.62,323.76 L987.14,322.50 L980.63,320.84 L974.08,318.80 L967.54,316.39 L961.00,313.62 L954.49,310.48 L948.04,306.98 L941.64,303.15 L935.34,298.98 L929.13,294.50 L923.04,289.70 L917.08,284.61 L911.28,279.24 L905.64,273.60 L900.18,267.71 L894.92,261.59 L889.87,255.24 L885.04,248.70 L880.46,241.98 L876.12,235.09 L872.05,228.05 L868.25,220.89 L864.74,213.62 L861.52,206.26 L858.60,198.84 L855.99,191.37 L853.71,183.88 L851.74,176.38 L850.11,168.90 L848.81,161.45 L847.84,154.06 L847.22,146.74 L846.94,139.53 L847.00,132.42 L847.41,125.46 L848.16,118.65 L849.24,112.01 L850.66,105.57 L852.42,99.33 L854.50,93.32 L856.91,87.55 L859.63,82.05 L862.65,76.81 L865.98,71.87 L869.60,67.23 L873.50,62.90 L877.67,58.90 L882.10,55.23 L886.77,51.91 L891.68,48.95 L896.81,46.36 L902.14,44.13 L907.67,42.29 L913.37,40.82 L919.23,39.75 L925.24,39.06 L931.37,38.77 L937.62,38.86 L943.96,39.35 L950.38,40.24 L956.86,41.50 L963.37,43.16 L969.92,45.20 L976.46,47.61 L983.00,50.38 L989.51,53.52 L995.96,57.02 L1002.36,60.85 L1008.66,65.02 L1014.87,69.50 L1020.96,74.30 L1026.92,79.39 L1032.72,84.76 L1038.36,90.40 L1043.82,96.29 L1049.08,102.41 L1054.13,108.76 L1058.96,115.30 L1063.54,122.02 Z" fill="none" stroke="#4f6199" stroke-opacity="0.480" stroke-width="2.02"/>
+<circle cx="869.6" cy="67.2" r="14.9" fill="#4f6199" fill-opacity="0.26" filter="url(#orb_light_blur)"/>
+<circle cx="869.6" cy="67.2" r="7.9" fill="#f5f2eb" fill-opacity="0.92"/>
+<circle cx="869.6" cy="67.2" r="6.0" fill="#4f6199"/>
+<circle cx="868.1" cy="65.7" r="1.9" fill="#ffffff" fill-opacity="0.45"/>
+<circle cx="1134.7" cy="113.1" r="14.9" fill="#8a5c3b" fill-opacity="0.26" filter="url(#orb_light_blur)"/>
+<circle cx="1134.7" cy="113.1" r="7.9" fill="#f5f2eb" fill-opacity="0.92"/>
+<circle cx="1134.7" cy="113.1" r="6.0" fill="#8a5c3b"/>
+<circle cx="1133.2" cy="111.6" r="1.9" fill="#ffffff" fill-opacity="0.45"/>
+<circle cx="1072.9" cy="289.9" r="14.9" fill="#a84c2e" fill-opacity="0.26" filter="url(#orb_light_blur)"/>
+<circle cx="1072.9" cy="289.9" r="7.9" fill="#f5f2eb" fill-opacity="0.92"/>
+<circle cx="1072.9" cy="289.9" r="6.0" fill="#a84c2e"/>
+<circle cx="1071.4" cy="288.4" r="1.9" fill="#ffffff" fill-opacity="0.45"/>
+<circle cx="825.0" cy="131.9" r="14.9" fill="#3b734f" fill-opacity="0.26" filter="url(#orb_light_blur)"/>
+<circle cx="825.0" cy="131.9" r="7.9" fill="#f5f2eb" fill-opacity="0.92"/>
+<circle cx="825.0" cy="131.9" r="6.0" fill="#3b734f"/>
+<circle cx="823.6" cy="130.4" r="1.9" fill="#ffffff" fill-opacity="0.45"/>
+<circle cx="912.9" cy="271.1" r="14.9" fill="#2e7387" fill-opacity="0.26" filter="url(#orb_light_blur)"/>
+<circle cx="912.9" cy="271.1" r="7.9" fill="#f5f2eb" fill-opacity="0.92"/>
+<circle cx="912.9" cy="271.1" r="6.0" fill="#2e7387"/>
+<circle cx="911.4" cy="269.6" r="1.9" fill="#ffffff" fill-opacity="0.45"/>
+<circle cx="972.0" cy="182.0" r="17.3" fill="#4f6199" fill-opacity="0.18" filter="url(#orb_light_blur)"/>
+<circle cx="972.0" cy="182.0" r="9.1" fill="none" stroke="#4f6199" stroke-opacity="0.35" stroke-width="1.15"/>
+<circle cx="972.0" cy="182.0" r="5.3" fill="#4f6199"/>
+
+    <!-- Left Editorial Typography -->
+    <text x="68" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.8" fill="#4f6199">STILL SOUNDSCAPES</text>
+    <text x="66" y="162" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="76" font-weight="400" letter-spacing="-2.0" fill="#242926">still</text>
+    <text x="68" y="210" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="23" font-weight="400" letter-spacing="-0.3" fill="#242926" fill-opacity="0.88">Some space for yourself.</text>
+    <text x="68" y="246" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#5e635b">Five gentle 3D soundscapes for iPhone, iPad, and Mac — generated live so you never hear a loop.</text>
+
+    <!-- Hairline divider above scene legend -->
+    <line x1="68" y1="278" x2="548" y2="278" stroke="#e4dfd5" stroke-width="1"/>
+    <circle cx="72.5" cy="304" r="4.5" fill="#4f6199"/><text x="83.0" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#5e635b">Veil</text><circle cx="151.7" cy="304" r="4.5" fill="#8a5c3b"/><text x="162.2" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#5e635b">Cabin</text><circle cx="238.7" cy="304" r="4.5" fill="#a84c2e"/><text x="249.2" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#5e635b">Ember</text><circle cx="325.7" cy="304" r="4.5" fill="#3b734f"/><text x="336.2" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#5e635b">Canopy</text><circle cx="420.5" cy="304" r="4.5" fill="#2e7387"/><text x="431.0" y="308.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#5e635b">Undertow</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="22" fill="none" stroke="#dcd7cd" stroke-width="1"/>
+</svg>
