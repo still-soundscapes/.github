@@ -5,6 +5,7 @@ This repository powers the [`still-soundscapes`](https://github.com/still-sounds
 ## Contents
 
 - [`profile/README.md`](profile/README.md) — Organization homepage rendered at `https://github.com/still-soundscapes`.
+- [`REQUIREMENTS.md`](REQUIREMENTS.md) — Reusable technical, visual, and QA specification for agents setting up a GitHub organization to the same standard.
 - `assets/` — Adaptive Light & Dark SVGs:
   - `org-banner-light.svg` / `org-banner-dark.svg` — Organization hero banner (`1280×360`).
   - `soundscapes-strip-light.svg` / `soundscapes-strip-dark.svg` — Five-soundscape panoramic artwork strip (`1280×260`).
