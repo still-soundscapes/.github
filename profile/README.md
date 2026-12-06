@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://still-soundscapes.github.io/">Website</a> &nbsp;·&nbsp;
   <a href="https://github.com/still-soundscapes/still">App Source</a> &nbsp;·&nbsp;
-  <a href="https://github.com/still-soundscapes/still/wiki">Technical Wiki</a> &nbsp;·&nbsp;
+  <a href="https://github.com/still-soundscapes/still/tree/main/docs">Technical Docs</a> &nbsp;·&nbsp;
   <a href="https://still-soundscapes.github.io/support.html">Support</a> &nbsp;·&nbsp;
   <a href="https://still-soundscapes.github.io/privacy.html">Privacy</a>
 </p>

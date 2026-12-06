@@ -51,7 +51,7 @@ This document captures the high-level engineering, visual, accessibility, platfo
 - **Silent offline regression suite:** Provide fast, silent CLI test runners (`test.sh`, DSP unit tests, UI snapshot/accessibility tests, signing/entitlement verification scripts) that run without disturbing developer audio or requiring physical hardware.
 - **Clear documentation split:**
   - Keep end-user copy clean and jargon-free on the public website (`<org>.github.io`).
-  - Keep engineering deep dives (architecture, power engineering, signing & verification) in a dedicated technical Wiki (`docs/wiki/` mirrored to the GitHub Wiki).
+  - Keep engineering deep dives (architecture, power engineering, signing & verification) in Markdown under `docs/` inside the app repository (with a `docs/README.md` index) rather than a separate GitHub Wiki repo.
 
 ### 6. Deployment & App Store Artifacts
 Every shippable release should produce a complete, versioned deployment kit:
