@@ -20,3 +20,7 @@ This repository powers the [`still-soundscapes`](https://github.com/still-sounds
 ```bash
 python3 scripts/generate_art.py
 ```
+
+## License
+
+Organization profile artwork and brand assets are copyright © 2026 Still Soundscapes and licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)** license — see [`LICENSE`](LICENSE).
